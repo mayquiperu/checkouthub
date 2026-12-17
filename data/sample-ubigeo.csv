@@ -1,0 +1,84 @@
+region,provincia,distrito
+Lima,Lima,Lima
+Lima,Lima,Miraflores
+Lima,Lima,San Isidro
+Lima,Lima,Surco
+Lima,Lima,San Borja
+Lima,Lima,La Molina
+Lima,Lima,Barranco
+Lima,Lima,Chorrillos
+Lima,Lima,San Miguel
+Lima,Lima,Magdalena
+Lima,Lima,Pueblo Libre
+Lima,Lima,Jesus Maria
+Lima,Lima,Lince
+Lima,Lima,Breña
+Lima,Lima,Rimac
+Lima,Lima,Los Olivos
+Lima,Lima,San Martin de Porres
+Lima,Lima,Independencia
+Lima,Lima,Comas
+Lima,Lima,Carabayllo
+Lima,Lima,Puente Piedra
+Lima,Lima,Ancon
+Lima,Lima,Santa Rosa
+Lima,Lima,Ventanilla
+Lima,Lima,Callao
+Lima,Cañete,San Vicente de Cañete
+Lima,Cañete,Imperial
+Lima,Cañete,Mala
+Lima,Huaura,Huacho
+Lima,Huaura,Hualmay
+Lima,Huaral,Huaral
+Arequipa,Arequipa,Arequipa
+Arequipa,Arequipa,Cerro Colorado
+Arequipa,Arequipa,Yanahuara
+Arequipa,Arequipa,Cayma
+Arequipa,Arequipa,Paucarpata
+Arequipa,Arequipa,Socabaya
+Arequipa,Arequipa,Jacobito
+Arequipa,Camaná,Camaná
+Arequipa,Islay,Mollendo
+Cusco,Cusco,Cusco
+Cusco,Cusco,Santiago
+Cusco,Cusco,San Sebastian
+Cusco,Cusco,Wanchaq
+Cusco,Urubamba,Urubamba
+Cusco,Urubamba,Machu Picchu
+Piura,Piura,Piura
+Piura,Piura,Castilla
+Piura,Piura,Catacaos
+Piura,Sullana,Sullana
+Piura,Talara,Talara
+La Libertad,Trujillo,Trujillo
+La Libertad,Trujillo,Víctor Larco
+La Libertad,Trujillo,La Esperanza
+La Libertad,Trujillo,El Porvenir
+Lambayeque,Chiclayo,Chiclayo
+Lambayeque,Chiclayo,La Victoria
+Lambayeque,Chiclayo,Jose Leonardo Ortiz
+Ica,Ica,Ica
+Ica,Ica,Los Aquijes
+Ica,Pisco,Pisco
+Ica,Chincha,Chincha Alta
+Junín,Huancayo,Huancayo
+Junín,Huancayo,El Tambo
+Junín,Huancayo,Chilca
+Ancash,Huaraz,Huaraz
+Ancash,Huaraz,Independencia
+Puno,Puno,Puno
+Tacna,Tacna,Tacna
+Moquegua,Mariscal Nieto,Moquegua
+Tumbes,Tumbes,Tumbes
+Amazonas,Chachapoyas,Chachapoyas
+San Martín,Tarapoto,Tarapoto
+Ucayali,Coronel Portillo,Pucallpa
+Loreto,Maynas,Iquitos
+Loreto,Maynas,San Juan Bautista
+Madre de Dios,Tambopata,Puerto Maldonado
+Pasco,Pasco,Cerro de Pasco
+Huancavelica,Huancavelica,Huancavelica
+Ayacucho,Huamanga,Ayacucho
+Apurímac,Abancay,Abancay
+Huánuco,Huánuco,Huánuco
+Cajamarca,Cajamarca,Cajamarca

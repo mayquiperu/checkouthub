@@ -1,0 +1,483 @@
+.puc-card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    padding: 16px;
+    margin: 16px 0;
+    max-width: 100%;
+}
+.puc-card h2 {
+    margin-top: 0;
+}
+.puc-selector select {
+    width: 100%;
+    max-width: 320px;
+}
+.puc-fields-table {
+    border-collapse: collapse;
+    width: 100%;
+}
+.puc-fields-table th,
+.puc-fields-table td {
+    padding: 6px 8px;
+    vertical-align: middle;
+}
+.puc-fields-table input[type="text"],
+.puc-fields-table input[type="email"],
+.puc-fields-table input[type="number"],
+.puc-fields-table input[type="password"],
+.puc-fields-table input[type="tel"],
+.puc-fields-table select,
+.puc-fields-table textarea {
+    width: 100%;
+}
+.puc-sortable {
+    border-collapse: collapse;
+    width: 100%;
+}
+tr.puc-field-row {
+    background: #fff;
+}
+tr.puc-field-row:hover {
+    background: #f6f7f7;
+}
+.puc-field-row .puc-handle {
+    cursor: move;
+}
+td.puc-handle {
+    cursor: move;
+    text-align: center;
+}
+.puc-delete-button {
+    background: #dc3232;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    padding: 2px 8px;
+    cursor: pointer;
+    font-size: 16px;
+    line-height: 1;
+}
+.puc-delete-button.puc-deleted {
+    background: #7a1f1f;
+}
+.puc-delete-button:hover {
+    opacity: 0.85;
+}
+tr.puc-marked-delete {
+    opacity: 0.55;
+}
+tr.puc-marked-delete td {
+    text-decoration: line-through;
+}
+
+/*
+ * Campos de entrega: solo se ocultan cuando el checkout está en modo
+ * "Recojo en tienda". El JS pone/quita la clase puc-recojo en el body.
+ * No usar display:none global: impediría mostrarlos al elegir Delivery.
+ */
+body.puc-recojo .puc-delivery-only,
+body.puc-recojo .puc-delivery-only-wrap {
+    display: none !important;
+}
+
+/*
+ * ============================================================
+ *  Ajustes (admin): cabecera oscura + pestañas + tarjetas
+ * ============================================================
+ */
+.puc-wrap {
+    max-width: none;
+    margin: 16px 0 0;
+    padding: 0;
+}
+
+/* --- Banner superior --- */
+.puc-header {
+    background: linear-gradient(112deg, #0a1c34 0%, #103055 42%, #16446f 68%, #1c5f8c 100%);
+    border-radius: 14px;
+    padding: 24px 28px 22px;
+    color: #fff;
+    box-shadow: 0 8px 24px rgba(10, 28, 52, .28);
+}
+.puc-header-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.puc-brand {
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+    min-width: 0;
+}
+.puc-header-lead {
+    margin: 18px 0 0;
+    font-size: 13.5px;
+    line-height: 1.6;
+    color: #c9dcf0;
+    max-width: 900px;
+}
+.puc-logo-card {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border-radius: 12px;
+    padding: 9px 16px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, .22);
+}
+.puc-logo-card img {
+    display: block;
+    height: 54px;
+    width: auto;
+}
+.puc-header-text {
+    flex: 1 1 240px;
+    min-width: 180px;
+    padding-top: 8px;
+}
+.puc-wrap .puc-header-text h1 {
+    margin: 0 0 7px;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -.6px;
+    color: #fff;
+}
+.puc-wrap .puc-header-text h1 span {
+    color: #ff7a1a;
+}
+.puc-header-text p {
+    margin: 0;
+    font-size: 13.5px;
+    line-height: 1.6;
+    color: #c9dcf0;
+    max-width: 760px;
+}
+.puc-version {
+    display: inline-block;
+    margin-top: 16px;
+    background: rgba(255, 255, 255, .12);
+    border: 1px solid rgba(255, 255, 255, .28);
+    border-radius: 999px;
+    padding: 8px 18px;
+    font-size: 12.5px;
+    color: #fff;
+    white-space: nowrap;
+}
+.puc-version strong {
+    color: #ffb02e;
+    font-weight: 700;
+}
+
+/* --- Pestañas --- */
+.puc-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    background: #fff;
+    border: 1px solid #e4e8ee;
+    border-radius: 12px;
+    padding: 7px 9px;
+    margin: 12px 0 20px;
+    box-shadow: 0 1px 3px rgba(16, 24, 40, .05);
+}
+.puc-wrap a.puc-tab {
+    display: inline-block;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #0b1f3a;
+    text-decoration: none;
+    transition: background .15s ease, color .15s ease;
+}
+.puc-wrap a.puc-tab:hover {
+    background: #eef3f9;
+    color: #0b1f3a;
+}
+.puc-wrap a.puc-tab.is-active,
+.puc-wrap a.puc-tab.is-active:hover {
+    background: #0b1f3a;
+    color: #fff;
+}
+
+/* --- Tarjetas --- */
+.puc-wrap .puc-card {
+    background: #fff;
+    border: 1px solid #e6eaf0;
+    border-radius: 14px;
+    padding: 24px 26px;
+    margin: 0 0 18px;
+    box-shadow: 0 1px 3px rgba(16, 24, 40, .06);
+}
+.puc-wrap .puc-card h2 {
+    margin-top: 0;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: -.2px;
+    color: #101828;
+}
+.puc-wrap .puc-card h3 {
+    font-size: 14.5px;
+    font-weight: 700;
+    color: #101828;
+    margin-bottom: 4px;
+}
+.puc-wrap .puc-card p {
+    color: #475467;
+}
+.puc-wrap .puc-card p.description,
+.puc-wrap .puc-card .description {
+    color: #667085;
+    font-size: 12.5px;
+}
+.puc-wrap .puc-card hr {
+    border: 0;
+    border-top: 1px solid #eaecf0;
+    margin: 20px 0;
+}
+.puc-wrap .puc-card ul,
+.puc-wrap .puc-card ol {
+    margin: 8px 0;
+    padding-left: 20px;
+}
+.puc-wrap .puc-card li {
+    margin-bottom: 5px;
+    color: #344054;
+}
+.puc-wrap .puc-card code {
+    background: #f2f4f7;
+    border-radius: 5px;
+    padding: 1px 6px;
+    font-size: 12.5px;
+}
+.puc-wrap .puc-card .notice {
+    border-radius: 10px;
+}
+
+/* --- Controles --- */
+.puc-wrap .puc-card input[type="text"],
+.puc-wrap .puc-card input[type="email"],
+.puc-wrap .puc-card input[type="number"],
+.puc-wrap .puc-card input[type="search"],
+.puc-wrap .puc-card input[type="url"],
+.puc-wrap .puc-card input[type="password"],
+.puc-wrap .puc-card input[type="tel"],
+.puc-wrap .puc-card input[type="file"],
+.puc-wrap .puc-card select,
+.puc-wrap .puc-card textarea {
+    border: 1px solid #d0d5dd;
+    border-radius: 9px;
+    padding: 9px 12px;
+    font-size: 13.5px;
+    background: #fff;
+    color: #101828;
+    box-shadow: none;
+    max-width: 100%;
+}
+.puc-wrap .puc-card input[type="text"]:focus,
+.puc-wrap .puc-card input[type="email"]:focus,
+.puc-wrap .puc-card input[type="number"]:focus,
+.puc-wrap .puc-card input[type="search"]:focus,
+.puc-wrap .puc-card input[type="url"]:focus,
+.puc-wrap .puc-card input[type="password"]:focus,
+.puc-wrap .puc-card input[type="tel"]:focus,
+.puc-wrap .puc-card select:focus,
+.puc-wrap .puc-card textarea:focus {
+    border-color: #1c5f8c;
+    box-shadow: 0 0 0 3px rgba(28, 95, 140, .15);
+}
+.puc-wrap .puc-card label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #101828;
+}
+.puc-wrap .puc-card .button,
+.puc-wrap .puc-card .button-primary,
+.puc-wrap .puc-card .button-secondary {
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    height: auto;
+    line-height: 1.5;
+    padding: 7px 16px;
+}
+.puc-wrap .puc-card input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin-top: 0;
+}
+.puc-wrap .puc-card input[type="checkbox"]:checked {
+    background-color: #0b1f3a;
+    border-color: #0b1f3a;
+}
+
+/* --- Rejilla de dos columnas --- */
+.puc-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 24px;
+}
+@media (max-width: 782px) {
+    .puc-grid {
+        grid-template-columns: 1fr;
+    }
+    .puc-logo-card img {
+        height: 44px;
+    }
+    .puc-wrap .puc-header-text h1 {
+        font-size: 23px;
+    }
+}
+
+/* --- Filas tipo opción (checkbox con descripción) --- */
+.puc-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    background: #f8fafc;
+    border: 1px solid #e6eaf0;
+    border-radius: 11px;
+    padding: 13px 15px;
+    margin-bottom: 11px;
+}
+.puc-option input[type="checkbox"] {
+    margin-top: 2px;
+    flex: 0 0 auto;
+}
+.puc-option .puc-option-text strong {
+    display: block;
+    font-size: 13.5px;
+    color: #101828;
+    margin-bottom: 2px;
+}
+.puc-option .puc-option-text span {
+    font-size: 12.5px;
+    color: #667085;
+    line-height: 1.5;
+}
+
+/* --- Tablas dentro de las tarjetas --- */
+.puc-wrap .puc-card table.widefat {
+    border: 1px solid #eaecf0;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: none;
+}
+.puc-wrap .puc-card table.widefat thead th {
+    background: #0b1f3a;
+    color: #fff;
+    border: none;
+    border-bottom: 0;
+    font-size: 11.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    padding: 11px 9px;
+    vertical-align: middle;
+}
+.puc-wrap .puc-card table.widefat tbody td {
+    border-color: #eaecf0;
+    padding: 8px 9px;
+    vertical-align: middle;
+}
+.puc-wrap .puc-card table.widefat tbody tr:nth-child(odd) td {
+    background: #fbfcfd;
+}
+.puc-wrap .puc-card table.widefat tbody tr:hover td {
+    background: #f2f6fb;
+}
+.puc-wrap .puc-fields-table input[type="text"],
+.puc-wrap .puc-fields-table input[type="email"],
+.puc-wrap .puc-fields-table input[type="number"],
+.puc-wrap .puc-fields-table select,
+.puc-wrap .puc-fields-table textarea {
+    padding: 7px 9px;
+    font-size: 13px;
+    border-radius: 7px;
+}
+.puc-wrap .puc-fields-table td {
+    font-size: 13px;
+    color: #344054;
+}
+.puc-wrap .puc-fields-table td code {
+    font-size: 12px;
+}
+.puc-wrap .puc-card .tablenav {
+    margin-top: 14px;
+}
+
+/* --- Cajas de campo dentro de la rejilla --- */
+.puc-field-box {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.puc-field-box > label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #101828;
+}
+.puc-field-box p.description {
+    margin: 0 0 8px;
+}
+.puc-field-box--check,
+.puc-field-box--checks {
+    justify-content: flex-end;
+}
+.puc-field-box--checks {
+    gap: 0;
+}
+.puc-grid--4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.puc-grid--2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+@media (max-width: 1100px) {
+    .puc-grid--4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+@media (max-width: 782px) {
+    .puc-grid--4,
+    .puc-grid--2 {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* --- Cajas con fondo (importar / descargar) --- */
+.puc-import-boxes .puc-field-box {
+    background: #f8fafc;
+    border: 1px solid #e6eaf0;
+    border-radius: 11px;
+    padding: 16px 18px;
+}
+
+/* --- Formularios de filtro --- */
+.puc-filter-form {
+    background: #f8fafc;
+    border: 1px solid #e6eaf0;
+    border-radius: 11px;
+    padding: 16px 18px;
+    margin: 14px 0 18px;
+}
+.puc-form-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 14px;
+}
+.puc-check-inline {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-weight: 600;
+    font-size: 13px;
+    color: #101828;
+    cursor: pointer;
+}
+
