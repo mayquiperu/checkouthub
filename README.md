@@ -1,3 +1,5 @@
+![CheckoutHub](assets/img/checkouthub-logo.png)
+
 # CheckoutHub
 
 Plugin para WordPress/WooCommerce que agrega **Región, Provincia y Distrito** (UBIGEO de Perú) al checkout y expone la lista para que otros plugins la consuman.
