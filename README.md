@@ -2,12 +2,12 @@
 
 # CheckoutHub
 
-Plugin para WordPress/WooCommerce que agrega **Región, Provincia y Distrito** (UBIGEO de Perú) al checkout y expone la lista para que otros plugins la consuman.
+Plugin para WordPress y WooCommerce que agrega **Región, Provincia y Distrito** (UBIGEO de Perú u otros más) al checkout y expone la lista para que otros plugins la consuman.
 
 ## Instalación
 
-1. Copia la carpeta `peru-ubigeo-checkout` a `wp-content/plugins/`.
-2. Activa el plugin desde WordPress.
+1. Descargar el instalador **checkouthub.zip** e instalalo en **Wordpress**.
+2. Activa el plugin.
 3. Ve a **CheckoutHub** en el menú de administración.
 4. Importa tu CSV de distritos (formato `region,provincia,distrito`, UTF-8).
 
